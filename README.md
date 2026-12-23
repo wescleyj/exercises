@@ -36,3 +36,7 @@ The lists may include solutions in different languages and tools, such as:
 ## 📜 License
 
 This repository is licensed under the [MIT](LICENSE) license. Feel free to explore, use, and contribute.
+
+## Author
+
+Wescley Júnior — [wescley.dev](https://wescley.dev)
