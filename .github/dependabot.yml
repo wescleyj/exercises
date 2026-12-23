@@ -1,10 +1,14 @@
 version: 2
+multi-ecosystem-groups:
+  weekly:
+    schedule:
+      interval: weekly
+
 updates:
   - package-ecosystem: maven
     directory: "/JavaSpringBoot/CadastroDeNinjas"
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 3
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+    patterns: ["*"]
+    multi-ecosystem-group: weekly
